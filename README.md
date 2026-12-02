@@ -5,11 +5,6 @@
 Code and data for the submitted paper *Estimating micron-scale tooth bends in spur gears without fault data using a
 physics-informed neural network with a trainable bend*.
 
-From casing vibration measured at several shaft speeds, the pipeline estimates the tip bend (µm) of one
-pinion tooth. No fault data are used for training. One physics-informed neural network (PINN) is trained
-per measurement file. All the networks of a gearbox build share a single trainable bend, which enters the
-model only through the gear-mesh forcing. The bend that lets the networks explain every file while obeying
-the gearbox's identified dynamics is the estimate.
 
 ## Quick start
 
@@ -130,12 +125,12 @@ For a gear whose faulty tooth is unknown, run the joint PINN once per tooth inde
 
 Outputs of `python run_pipeline.py` (seed 0, CPU), saved in `results/`:
 
-| Build | Seeded bend | Estimated bend | 95% interval | θ | Load-path R² on \|H\| |
-|---|---:|---:|---:|---:|---:|
-| `healthy` | 0 µm | 0.79 µm | 0.00–2.20 µm | 2.8° | 0.43 |
-| `healthy_rebuild` | 0 µm | 1.20 µm | 0.24–2.16 µm | −4.5° | 0.75 |
-| `bend_10um` | 10 µm | 7.14 µm | 5.98–8.31 µm | −3.5° | 0.49 |
-| `bend_50um` | 50 µm | 5.74 µm | 4.50–6.97 µm | −57.2° | 0.06 |
+| Build | Seeded bend | Estimated bend | 95% interval |
+|---|---:|---:|---:|
+| `healthy` | 0 µm | 0.79 µm | 0.00–2.20 µm | 
+| `healthy_rebuild` | 0 µm | 1.20 µm | 0.24–2.16 µm | 
+| `bend_10um` | 10 µm | 7.14 µm | 5.98–8.31 µm | 
+| `bend_50um` | 50 µm | 5.74 µm | 4.50–6.97 µm | 
 
 Both healthy builds give small bends whose intervals reach within about 0.2 µm of zero. The 10 µm build is
 estimated at 7.1 µm (interval 6.0–8.3 µm), and the 50 µm build at 5.7 µm, significantly below its seeded bend. 
