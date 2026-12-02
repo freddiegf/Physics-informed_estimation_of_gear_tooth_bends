@@ -67,12 +67,12 @@ encoder signal (4 pulses per revolution, one of them shorter). The pipeline uses
 The acceleration channels are in m s⁻²: the acquisition system applied the accelerometer sensitivity, so
 the `Volts` unit label in the `.lvm` headers is a LabVIEW default and does not apply to them.
 
-| Build (`data/` folder) | Seeded bend | Files | Input speeds | Recorded |
-|---|---|---|---|---|
-| `healthy` | 0 µm | 15 | 20–34 Hz | 13 Feb 2026 |
-| `healthy_rebuild` | 0 µm | 12 | 20–31 Hz | 3 Feb 2026 |
-| `bend_10um` | 10 µm | 15 | 20–34 Hz | 13 Feb 2026 |
-| `bend_50um` | 50 µm | 15 | 20–34 Hz | 11 Feb 2026 |
+| Build (`data/` folder) | Seeded bend | Files | Input speeds | 
+|---|---|---|---|
+| `healthy` | 0 µm | 15 | 20–34 Hz | 
+| `healthy_rebuild` | 0 µm | 12 | 20–31 Hz | 
+| `bend_10um` | 10 µm | 15 | 20–34 Hz | 
+| `bend_50um` | 50 µm | 15 | 20–34 Hz | 
 
 Files are named `{build}_{speed}Hz.lvm` by nominal input speed; the measured speed, about 0.3 Hz higher,
 is computed in step 1.
