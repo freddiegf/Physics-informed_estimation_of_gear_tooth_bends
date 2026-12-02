@@ -1,0 +1,161 @@
+{
+  "build": "healthy_rebuild",
+  "tooth": 3,
+  "seeded_bend_um": 0,
+  "bend_um": 1.1973768472671509,
+  "ci95_um": [
+    0.2381521568793763,
+    2.1566015376549252
+  ],
+  "sd_um": 0.4894003522386605,
+  "curvature_nats_per_um2": 4.175143865352576,
+  "curvature_points_um": [
+    0.6973768472671509,
+    1.6973768472671509
+  ],
+  "total_loss": 1.2403625519578851,
+  "bend_at_end_of_cooling_um": 3.430288314819336,
+  "bend_change_last_20_epochs_um": 0.020036816596984863,
+  "theta_deg": -4.527768390584068,
+  "n_files": 12,
+  "files": [
+    {
+      "filename": "healthy_rebuild_20Hz.lvm",
+      "rotation_freq_hz": 20.293462768341463,
+      "loss": 0.17803260502843393,
+      "data_rms": 0.05818335638728027,
+      "physics_rms": 0.0518297579746101,
+      "score_nats_per_um": 0.017241944073931644,
+      "influence_um": 0.00492704790953778
+    },
+    {
+      "filename": "healthy_rebuild_21Hz.lvm",
+      "rotation_freq_hz": 21.288530026434028,
+      "loss": 0.11895730515466087,
+      "data_rms": 0.062491645996317895,
+      "physics_rms": 0.058841397646143906,
+      "score_nats_per_um": -0.37384197849966067,
+      "influence_um": -0.08874252017864274
+    },
+    {
+      "filename": "healthy_rebuild_22Hz.lvm",
+      "rotation_freq_hz": 22.296897768098685,
+      "loss": 0.09642256100378424,
+      "data_rms": 0.06584154873111146,
+      "physics_rms": 0.06916600239342997,
+      "score_nats_per_um": -0.31400422383012533,
+      "influence_um": -0.07441061771029936
+    },
+    {
+      "filename": "healthy_rebuild_23Hz.lvm",
+      "rotation_freq_hz": 23.303572357791108,
+      "loss": 0.05421214378528909,
+      "data_rms": 0.06751428845344727,
+      "physics_rms": 0.07717314341656181,
+      "score_nats_per_um": -0.23863347461397377,
+      "influence_um": -0.056358365704897675
+    },
+    {
+      "filename": "healthy_rebuild_24Hz.lvm",
+      "rotation_freq_hz": 24.297748328261456,
+      "loss": 0.04194572217452141,
+      "data_rms": 0.06641741039048128,
+      "physics_rms": 0.07387182762703087,
+      "score_nats_per_um": -0.06410407846498267,
+      "influence_um": -0.01455635797114675
+    },
+    {
+      "filename": "healthy_rebuild_25Hz.lvm",
+      "rotation_freq_hz": 25.30421850591195,
+      "loss": 0.045254755672184364,
+      "data_rms": 0.06645303407905921,
+      "physics_rms": 0.06741209619048454,
+      "score_nats_per_um": 0.03410046288889516,
+      "influence_um": 0.008964877349347963
+    },
+    {
+      "filename": "healthy_rebuild_26Hz.lvm",
+      "rotation_freq_hz": 26.311874822874895,
+      "loss": 0.06918152484519867,
+      "data_rms": 0.08392149362655953,
+      "physics_rms": 0.07851032555160702,
+      "score_nats_per_um": 0.07265787058741636,
+      "influence_um": 0.018199866356191485
+    },
+    {
+      "filename": "healthy_rebuild_27Hz.lvm",
+      "rotation_freq_hz": 27.302328006143792,
+      "loss": 0.09884252509849298,
+      "data_rms": 0.09136059888549339,
+      "physics_rms": 0.07857971846419386,
+      "score_nats_per_um": 0.13749522613169668,
+      "influence_um": 0.03372923675282213
+    },
+    {
+      "filename": "healthy_rebuild_28Hz.lvm",
+      "rotation_freq_hz": 28.3103879238808,
+      "loss": 0.12356090637766673,
+      "data_rms": 0.09915550839816475,
+      "physics_rms": 0.08002128170078318,
+      "score_nats_per_um": 0.17450909086881494,
+      "influence_um": 0.04259452761004929
+    },
+    {
+      "filename": "healthy_rebuild_29Hz.lvm",
+      "rotation_freq_hz": 29.31582596481617,
+      "loss": 0.13863402774288058,
+      "data_rms": 0.10313400552660203,
+      "physics_rms": 0.07928907182068544,
+      "score_nats_per_um": 0.128743011814173,
+      "influence_um": 0.03163297022889371
+    },
+    {
+      "filename": "healthy_rebuild_30Hz.lvm",
+      "rotation_freq_hz": 30.304457122829373,
+      "loss": 0.13951872485158875,
+      "data_rms": 0.09707799373355454,
+      "physics_rms": 0.07239465239338636,
+      "score_nats_per_um": 0.2051707339325588,
+      "influence_um": 0.04993838067297952
+    },
+    {
+      "filename": "healthy_rebuild_31Hz.lvm",
+      "rotation_freq_hz": 31.310553766459464,
+      "loss": 0.13579975022318358,
+      "data_rms": 0.098065218537667,
+      "physics_rms": 0.07207545552436043,
+      "score_nats_per_um": 0.1807151377527767,
+      "influence_um": 0.044080954685164625
+    }
+  ],
+  "settings": {
+    "HIDDEN_SIZE": 128,
+    "NUM_LAYERS": 3,
+    "LAMBDA_PHYSICS": 1.0,
+    "LAMBDA_DATA": 1.0,
+    "N_EFF": 29,
+    "BEND_RANGE_UM": [
+      0.0,
+      20.0
+    ],
+    "BEND_INIT_UM": 0.0,
+    "WARMUP_EPOCHS": 100,
+    "EXPLORE_EPOCHS": 250,
+    "COOL_EPOCHS": 100,
+    "SMOOTH_EPOCHS": 250,
+    "ANNEAL_T0": 3.0,
+    "LANGEVIN_ETA_UM2": 0.08,
+    "GRAD_FRACTION": 0.5,
+    "SMOOTH_BEND_LR_UM": 0.2,
+    "SMOOTH_BEND_HOLD": 0.75,
+    "SMOOTH_NET_HOLD": 0.5,
+    "BATCH_SIZE": 64,
+    "LEARNING_RATE": 0.001,
+    "GRAD_CLIP": 30.0,
+    "SEED": 0,
+    "UNC_STEP_UM": 0.5,
+    "UNC_EPOCHS": 80,
+    "UNC_LR": 0.0003
+  },
+  "runtime_min": 11.925165768464407
+}

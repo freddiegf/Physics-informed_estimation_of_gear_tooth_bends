@@ -1,0 +1,188 @@
+{
+  "build": "bend_50um",
+  "tooth": 3,
+  "seeded_bend_um": 50,
+  "bend_um": 5.735014915466309,
+  "ci95_um": [
+    4.50435677853092,
+    6.965673052401697
+  ],
+  "sd_um": 0.6278868045588716,
+  "curvature_nats_per_um2": 2.536514139839277,
+  "curvature_points_um": [
+    5.235014915466309,
+    6.235014915466309
+  ],
+  "total_loss": 2.2398317776072214,
+  "bend_at_end_of_cooling_um": 5.284829139709473,
+  "bend_change_last_20_epochs_um": 0.02462625503540039,
+  "theta_deg": -57.1817708002373,
+  "n_files": 15,
+  "files": [
+    {
+      "filename": "bend_50um_20Hz.lvm",
+      "rotation_freq_hz": 20.258697998582374,
+      "loss": 0.16516693621968032,
+      "data_rms": 0.08806586389131614,
+      "physics_rms": 0.06938200445376642,
+      "score_nats_per_um": 0.2619100258796973,
+      "influence_um": 0.10238190314602885
+    },
+    {
+      "filename": "bend_50um_21Hz.lvm",
+      "rotation_freq_hz": 21.248376092125152,
+      "loss": 0.11642152572392997,
+      "data_rms": 0.0781368934239972,
+      "physics_rms": 0.0647968753781452,
+      "score_nats_per_um": 0.12006644128094462,
+      "influence_um": 0.04646122745535818
+    },
+    {
+      "filename": "bend_50um_22Hz.lvm",
+      "rotation_freq_hz": 22.257710584779037,
+      "loss": 0.10715591428266283,
+      "data_rms": 0.10644243360673766,
+      "physics_rms": 0.08958858778832937,
+      "score_nats_per_um": -0.239337982377347,
+      "influence_um": -0.09523103359431404
+    },
+    {
+      "filename": "bend_50um_23Hz.lvm",
+      "rotation_freq_hz": 23.26359202246377,
+      "loss": 0.10328132277381298,
+      "data_rms": 0.11774179119123018,
+      "physics_rms": 0.10898821147056827,
+      "score_nats_per_um": -0.16519576168236882,
+      "influence_um": -0.0660010681348366
+    },
+    {
+      "filename": "bend_50um_24Hz.lvm",
+      "rotation_freq_hz": 24.258073339005517,
+      "loss": 0.09112198586931755,
+      "data_rms": 0.10175298989630227,
+      "physics_rms": 0.09201129849987032,
+      "score_nats_per_um": -0.1030520075309146,
+      "influence_um": -0.04150140019472732
+    },
+    {
+      "filename": "bend_50um_25Hz.lvm",
+      "rotation_freq_hz": 25.262581027159822,
+      "loss": 0.07189079159812826,
+      "data_rms": 0.08906805063824327,
+      "physics_rms": 0.07685739977709471,
+      "score_nats_per_um": 0.04056836541193941,
+      "influence_um": 0.015119759800838227
+    },
+    {
+      "filename": "bend_50um_26Hz.lvm",
+      "rotation_freq_hz": 26.27069266281781,
+      "loss": 0.06298202237106995,
+      "data_rms": 0.08332794557158653,
+      "physics_rms": 0.07106740021054911,
+      "score_nats_per_um": 0.1633885582620421,
+      "influence_um": 0.0635406185380519
+    },
+    {
+      "filename": "bend_50um_27Hz.lvm",
+      "rotation_freq_hz": 27.261770844930233,
+      "loss": 0.09520016682961731,
+      "data_rms": 0.09212964715939596,
+      "physics_rms": 0.07944369087980073,
+      "score_nats_per_um": -0.02707118693624552,
+      "influence_um": -0.011546581728986961
+    },
+    {
+      "filename": "bend_50um_28Hz.lvm",
+      "rotation_freq_hz": 28.268500577532077,
+      "loss": 0.11794842060596694,
+      "data_rms": 0.10009762625847751,
+      "physics_rms": 0.09050344615611829,
+      "score_nats_per_um": -0.08460220633165917,
+      "influence_um": -0.034227716634491194
+    },
+    {
+      "filename": "bend_50um_29Hz.lvm",
+      "rotation_freq_hz": 29.276695449561544,
+      "loss": 0.14690035054749212,
+      "data_rms": 0.11835143036747539,
+      "physics_rms": 0.1077145802426711,
+      "score_nats_per_um": -0.08040834183870539,
+      "influence_um": -0.032574319782849935
+    },
+    {
+      "filename": "bend_50um_30Hz.lvm",
+      "rotation_freq_hz": 30.271519222711866,
+      "loss": 0.16764889779568712,
+      "data_rms": 0.13312275692987355,
+      "physics_rms": 0.11828706650815912,
+      "score_nats_per_um": -0.10347861396460983,
+      "influence_um": -0.04166958629982124
+    },
+    {
+      "filename": "bend_50um_31Hz.lvm",
+      "rotation_freq_hz": 31.276486287887323,
+      "loss": 0.17972940191919434,
+      "data_rms": 0.1301413352740186,
+      "physics_rms": 0.11498673598229418,
+      "score_nats_per_um": -0.015846221112973,
+      "influence_um": -0.007121230556300901
+    },
+    {
+      "filename": "bend_50um_32Hz.lvm",
+      "rotation_freq_hz": 32.28058178478317,
+      "loss": 0.2319884255011016,
+      "data_rms": 0.16068411311023112,
+      "physics_rms": 0.13743594934774606,
+      "score_nats_per_um": 0.07623680535195275,
+      "influence_um": 0.029181751169147105
+    },
+    {
+      "filename": "bend_50um_33Hz.lvm",
+      "rotation_freq_hz": 33.271713674623,
+      "loss": 0.27135209436608426,
+      "data_rms": 0.18824054298255732,
+      "physics_rms": 0.15356456225555828,
+      "score_nats_per_um": 0.07833202205379436,
+      "influence_um": 0.03000777325549525
+    },
+    {
+      "filename": "bend_50um_34Hz.lvm",
+      "rotation_freq_hz": 34.278740473236375,
+      "loss": 0.3110435212034758,
+      "data_rms": 0.20002209739988244,
+      "physics_rms": 0.15674941240434662,
+      "score_nats_per_um": 0.11174331682654916,
+      "influence_um": 0.04317990356140865
+    }
+  ],
+  "settings": {
+    "HIDDEN_SIZE": 128,
+    "NUM_LAYERS": 3,
+    "LAMBDA_PHYSICS": 1.0,
+    "LAMBDA_DATA": 1.0,
+    "N_EFF": 29,
+    "BEND_RANGE_UM": [
+      0.0,
+      20.0
+    ],
+    "BEND_INIT_UM": 0.0,
+    "WARMUP_EPOCHS": 100,
+    "EXPLORE_EPOCHS": 250,
+    "COOL_EPOCHS": 100,
+    "SMOOTH_EPOCHS": 250,
+    "ANNEAL_T0": 3.0,
+    "LANGEVIN_ETA_UM2": 0.08,
+    "GRAD_FRACTION": 0.5,
+    "SMOOTH_BEND_LR_UM": 0.2,
+    "SMOOTH_BEND_HOLD": 0.75,
+    "SMOOTH_NET_HOLD": 0.5,
+    "BATCH_SIZE": 64,
+    "LEARNING_RATE": 0.001,
+    "GRAD_CLIP": 30.0,
+    "SEED": 0,
+    "UNC_STEP_UM": 0.5,
+    "UNC_EPOCHS": 80,
+    "UNC_LR": 0.0003
+  },
+  "runtime_min": 9.020191280047099
+}
